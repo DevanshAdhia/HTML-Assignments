@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Profile &amp; Feedback</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fafafa;
+        }
+        header {
+            background: #ff4500;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .profile {
+            padding: 20px;
+        }
+        .singer-name {
+            font-family: 'Georgia', serif;
+            font-size: 2.5rem;
+            color: #2c3e50;
+        }
+        .top-song {
+            font-family: 'Trebuchet MS', sans-serif;
+            font-size: 1.5rem;
+            color: #c0392b;
+        }
+        .bio {
+            font-family: 'Courier New', monospace;
+            font-size: 1rem;
+            color: #34495e;
+        }
+        .feedback-form {
+            padding: 20px;
+            background: #ffffff;
+            margin: 20px;
+            border: 1px solid #ddd;
+        }
+        .feedback-form label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        .media-section {
+            padding: 20px;
+        }
+        iframe {
+            display: block;
+            margin-bottom: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <marquee behavior="scroll" direction="left" style="background: #000; color: #fff; padding: 10px; font-weight: bold;">
+        Biggest Blockbusters Now Showing!
+    </marquee>
+
+    <header>
+        <h1>Music &amp; Media Showcase</h1>
+    </header>
+
+    <section class="profile">
+        <div class="singer-name">Arijit Singh</div>
+        <div class="top-song">Top Song: Tum Hi Ho</div>
+        <div class="bio">Arijit Singh is known for his soulful voice and emotional playback singing across many Bollywood hits.</div>
+    </section>
+
+    <section class="feedback-form">
+        <h2>Flipkart-style Product Feedback</h2>
+        <form>
+            <label for="product">Product Name</label>
+            <input type="text" id="product" name="product" placeholder="Enter product name" />
+
+            <label>Rating</label>
+            <label><input type="radio" name="rating" value="1" /> 1 Star</label>
+            <label><input type="radio" name="rating" value="2" /> 2 Stars</label>
+            <label><input type="radio" name="rating" value="3" /> 3 Stars</label>
+            <label><input type="radio" name="rating" value="4" /> 4 Stars</label>
+            <label><input type="radio" name="rating" value="5" /> 5 Stars</label>
+
+            <label for="review">Review Text</label>
+            <textarea id="review" name="review" rows="4" cols="50" placeholder="Write your review"></textarea>
+
+            <label for="photo">Upload a Product Photo</label>
+            <input type="file" id="photo" name="photo" accept="image/*" />
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </section>
+
+    <section class="media-section">
+        <h2>Embedded Media</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/2v4vWJxvA1Y" title="IPL highlights video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe src="https://open.spotify.com/embed/track/6habFhsOp2NvshLv26DqMb" width="560" height="80" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
+    </section>
+
+    <script>
+        function showWelcome() {
+            alert('Welcome to Swiggy Deals!');
+        }
+        window.onload = showWelcome;
+    </script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML5 API Practice</title>
+</head>
+<body>
+    <h1>HTML5 API Practice</h1>
+
+    <section>
+        <h2>1. Local Storage Example</h2>
+        <button id="saveSpotifyUser">Save Spotify Username</button>
+        <button id="showSpotifyUser">Show Spotify Username</button>
+    </section>
+
+    <section>
+        <h2>2. Session Storage Favorite Food</h2>
+        <button id="saveFavFood">Save Favorite Food</button>
+        <p id="favFoodDisplay"></p>
+    </section>
+
+    <section>
+        <h2>3. Geolocation</h2>
+        <button id="showLocation">Show My Location</button>
+        <div id="locationOutput"></div>
+    </section>
+
+    <section>
+        <h2>4. Cricket Ball Canvas</h2>
+        <canvas id="cricketCanvas" width="200" height="200" style="border:1px solid #000000;"></canvas>
+    </section>
+
+    <script>
+        document.getElementById('saveSpotifyUser').addEventListener('click', function () {
+            var username = prompt('Enter your Spotify username:');
+            if (username) {
+                localStorage.setItem('spotifyUser', username);
+                alert('Spotify username saved.');
+            }
+        });
+
+        document.getElementById('showSpotifyUser').addEventListener('click', function () {
+            var username = localStorage.getItem('spotifyUser');
+            alert('Spotify username: ' + (username ? username : 'No username saved'));
+        });
+
+        document.getElementById('saveFavFood').addEventListener('click', function () {
+            var food = prompt('What is your favorite food?');
+            if (food) {
+                sessionStorage.setItem('favFood', food);
+                document.getElementById('favFoodDisplay').textContent = 'Favorite food saved: ' + food;
+            }
+        });
+
+        document.getElementById('showLocation').addEventListener('click', function () {
+            var output = document.getElementById('locationOutput');
+            if (!navigator.geolocation) {
+                output.textContent = 'Geolocation is not supported by your browser.';
+                return;
+            }
+            output.textContent = 'Getting location...';
+            navigator.geolocation.getCurrentPosition(
+                function (position) {
+                    output.textContent = 'Latitude: ' + position.coords.latitude + ', Longitude: ' + position.coords.longitude;
+                },
+                function (error) {
+                    output.textContent = 'Unable to retrieve location: ' + error.message;
+                }
+            );
+        });
+
+        var canvas = document.getElementById('cricketCanvas');
+        var ctx = canvas.getContext('2d');
+        ctx.fillStyle = 'red';
+        ctx.beginPath();
+        ctx.arc(100, 100, 80, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = 'white';
+        ctx.lineWidth = 6;
+        ctx.beginPath();
+        ctx.moveTo(30, 100);
+        ctx.lineTo(170, 100);
+        ctx.stroke();
+    </script>
+</body>
+</html>

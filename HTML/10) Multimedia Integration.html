@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Integration</title>
+</head>
+<body>
+    <h1>Multimedia Integration Practice</h1>
+
+    <h2>1. Favorite Song Audio</h2>
+    <audio controls>
+        <source src="audio/favorite-song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h2>2. IPL Highlights Video</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/2v4vWJxvA1Y" title="IPL highlights video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+    <h2>3. Short Video Clip</h2>
+    <video width="560" height="315" autoplay loop muted>
+        <source src="video/short-clip.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <h2>4. Chill Beats Playlist</h2>
+    <p>Enjoy two chill beats with controls enabled.</p>
+    <audio controls>
+        <source src="audio/chill-beat-1.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <br><br>
+    <audio controls>
+        <source src="audio/chill-beat-2.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h2>5. Video with Limited Controls</h2>
+    <video width="560" height="315" controls controlsList="nodownload noremoteplayback" muted>
+        <source src="video/short-clip.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</body>
+</html>

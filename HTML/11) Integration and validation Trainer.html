@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Multimedia Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header, nav, main, section, article, footer, aside {
+            padding: 16px;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+        }
+        nav {
+            background: #34495e;
+        }
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        nav li {
+            margin-right: 16px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+        .hero-image {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 16px 0;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+        }
+        .content-grid aside {
+            background: #ecf0f1;
+        }
+        footer {
+            background: #bdc3c7;
+            text-align: center;
+        }
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+            }
+            nav li {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Favorite App Layout</h1>
+        <p>Welcome to a responsive HTML page that works on desktop and mobile devices.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="overview">
+            <h2>Overview</h2>
+            <p>This page uses semantic HTML5 elements and responsive layout styles to avoid broken mobile design.</p>
+            <img src="https://via.placeholder.com/900x300?text=Responsive+Design" alt="Placeholder image showing a responsive app layout" class="hero-image">
+        </section>
+
+        <div class="content-grid">
+            <article id="features">
+                <h2>Key Features</h2>
+                <p>The navigation bar wraps cleanly on smaller screens, and the content grid stacks vertically on mobile.</p>
+                <p>Using semantic tags like <code>nav</code>, <code>section</code>, and <code>article</code> improves accessibility and SEO.</p>
+            </article>
+
+            <aside>
+                <h3>Mobile Fixes</h3>
+                <p>If the nav menu or image looked too wide on mobile before, the responsive CSS now prevents overflow.</p>
+            </aside>
+        </div>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>For more examples, this page includes a semantic structure that works across devices.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Responsive HTML Project</p>
+    </footer>
+</body>
+</html>

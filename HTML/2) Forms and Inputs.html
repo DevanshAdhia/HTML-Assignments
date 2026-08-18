@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms and Validation</title>
+</head>
+<body>
+    <h1>Food Review and Feedback Forms</h1>
+
+    <h2>1. Restaurant Review Form</h2>
+    <form action="#" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" pattern="[a-zA-Z0-9._%+-]+@gmail\.com" title="Please enter a Gmail address" required><br><br>
+
+        <label for="comments">Comments:</label><br>
+        <textarea id="comments" name="comments" rows="5" cols="40" required></textarea><br><br>
+
+        <button type="submit">Submit Review</button>
+    </form>
+
+    <h2>2. Music Streaming Login Form</h2>
+    <form action="#" method="post">
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <h2>3. Movie Booking Feedback Form</h2>
+    <form action="#" method="post">
+        <p>Rate your experience:</p>
+        <input type="radio" id="star1" name="rating" value="1">
+        <label for="star1">1 Star</label><br>
+        <input type="radio" id="star2" name="rating" value="2">
+        <label for="star2">2 Stars</label><br>
+        <input type="radio" id="star3" name="rating" value="3">
+        <label for="star3">3 Stars</label><br>
+        <input type="radio" id="star4" name="rating" value="4">
+        <label for="star4">4 Stars</label><br>
+        <input type="radio" id="star5" name="rating" value="5">
+        <label for="star5">5 Stars</label><br><br>
+
+        <p>Select the features you used:</p>
+        <input type="checkbox" id="seat" name="features" value="seat selection">
+        <label for="seat">Seat Selection</label><br>
+        <input type="checkbox" id="food" name="features" value="food order">
+        <label for="food">Food Order</label><br>
+        <input type="checkbox" id="payment" name="features" value="payment">
+        <label for="payment">Payment</label><br><br>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <h2>Validation Note</h2>
+    <p>Front-end validation uses HTML attributes like required and pattern to check input before the form is submitted, making the form feel faster and easier to use. Server-side validation happens after submission and is essential because a user can bypass browser checks or send altered data. A risk of relying only on front-end validation is that malicious or incorrect data can still reach the server.</p>
+</body>
+</html>
